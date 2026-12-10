@@ -25,3 +25,6 @@ See [reports/incident_response_report.md](reports/incident_response_report.md)
 
 ## Disclaimer
 Performed entirely within an isolated virtual lab I own. Never run these tools against systems without explicit authorization.
+## Screenshots
+![Wireshark capture](pcaps/screenshots/Kali%20linux-2026-12-09-12-41-04.png)
+![Network config](pcaps/screenshots/Kali%20linux-2026-12-09-12-41-58.png)
